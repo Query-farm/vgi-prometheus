@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1 (2026-12-01)
 
 - Prometheus v0.315.1 → v0.316.0. Duration expressions and the anchored/smoothed range
   selectors are now always on upstream, so the removed parser options are dropped (no behaviour
