@@ -24,12 +24,11 @@ import (
 	"github.com/prometheus/prometheus/promql/parser"
 )
 
-// promqlParser accepts the experimental functions and duration expressions so
-// that expressions valid on a current server are not rejected here.
+// promqlParser accepts the experimental functions so that expressions valid on a
+// current server are not rejected here. Duration expressions and the anchored /
+// smoothed range selectors are always on since Prometheus v0.316.
 var promqlParser = parser.NewParser(parser.Options{
-	EnableExperimentalFunctions:  true,
-	ExperimentalDurationExpr:     true,
-	EnableExtendedRangeSelectors: true,
+	EnableExperimentalFunctions: true,
 })
 
 // exprArgs is the single PromQL text column every PromQL tool takes.

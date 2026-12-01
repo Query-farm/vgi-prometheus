@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Prometheus v0.315.1 → v0.316.0. Duration expressions and the anchored/smoothed range
+  selectors are now always on upstream, so the removed parser options are dropped (no behaviour
+  change). Go 1.26.7 minimum (required by Prometheus v0.316).
+
 ## 0.1.2 (2026-11-16)
 
 - Bump vgi-go to 0.42.2.
