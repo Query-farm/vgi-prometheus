@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2 (2026-12-06)
+
+- Dependency updates:
+  - Bump the actions group with 3 updates (#20)
+  - Bump the go group with 3 updates (#21)
+
 ## 0.2.1 (2026-12-01)
 
 - Prometheus v0.315.1 → v0.316.0. Duration expressions and the anchored/smoothed range
